@@ -160,7 +160,7 @@ Navigate a neon PCB maze, collect logic gates (`AND`, `OR`, `XOR`, `FF`), beat y
 
 </div>
 
-<sub>*Note: The live website link resolves once `ItzFrameSync/ItzFrameSync.github.io` is published via GitHub Pages (included in this repo kit).*</sub>
+<sub>**Live now at [itzframesync.github.io/#/arcade](https://itzframesync.github.io/#/arcade)** — deployed automatically via GitHub Actions &amp; Pages.</sub>
 
 <img src="assets/icons/section-divider.svg" width="100%" alt="" />
 
@@ -201,8 +201,8 @@ Curated references I actually recommend for ECE, digital design, RTL & VLSI stud
 
 <br />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ItzFrameSync&show_icons=true&hide_border=true&bg_color=0a0f22&title_color=00e5ff&text_color=dce7f7&icon_color=9b5cff&ring_color=00e5ff" alt="ItzFrameSync GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItzFrameSync&layout=compact&hide_border=true&bg_color=0a0f22&title_color=00e5ff&text_color=dce7f7" alt="ItzFrameSync Top Languages" />
+<img height="170" src="assets/icons/github-stats.svg" alt="ItzFrameSync GitHub Stats" />
+<img height="170" src="assets/icons/top-languages.svg" alt="ItzFrameSync Top Languages" />
 
 <br />
 
@@ -225,7 +225,7 @@ Always open to chatting about digital design, Verilog bugs, FPGAs, DSP experimen
 | **GitHub** | [github.com/ItzFrameSync](https://github.com/ItzFrameSync) |
 | **Instagram** | [@itz_frame.sync](https://www.instagram.com/itz_frame.sync/) |
 | **Email** | [princejha299@gmail.com](mailto:princejha299@gmail.com) |
-| **Portfolio Website** | `https://itzframesync.github.io/` *(ready to deploy via GitHub Pages)* |
+| **Portfolio Website** | [itzframesync.github.io](https://itzframesync.github.io/) |
 | **LinkedIn** | `[PLACEHOLDER — add your verified LinkedIn URL]` |
 | **Resume / CV** | `[PLACEHOLDER — add your verified Resume link]` |
 
