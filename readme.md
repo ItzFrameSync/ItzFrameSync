@@ -46,7 +46,7 @@ I don't want to limit myself to one technology. I'm always curious about what's 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,linux,git,github,vscode" />
+<img src="https://skillicons.dev/icons?,python,linux,git,github,vscode" />
 
 </div>
 
