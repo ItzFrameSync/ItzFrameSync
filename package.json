@@ -1,0 +1,15 @@
+{
+  "name": "frame-sync-assets",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Deterministic pixel-art animation and SVG/GIF generator for FRAME.SYNC",
+  "scripts": {
+    "generate:assets": "node scripts/generate-assets.mjs",
+    "verify:assets": "node scripts/verify-assets.mjs"
+  },
+  "dependencies": {
+    "gifenc": "^1.0.3",
+    "pngjs": "^7.0.0"
+  }
+}
