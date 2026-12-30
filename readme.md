@@ -1,164 +1,135 @@
- <div align="center">
+# 🐰 PRINCE JHA | RABBIT-01 ENGINEERING LAB
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B16,45:301060,100:00D4FF&text=PRINCE%20JHA&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=CURIOUS%20MIND.%20HANDS-ON%20ENGINEER.&descAlignY=58&descSize=16" width="100%"/>
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=650&lines=Hey%2C+welcome+to+my+GitHub!+%F0%9F%91%8B;ECE+Student+%7C+Technology+Enthusiast;Exploring+Hardware+%26+Software;Building%2C+Breaking+%26+Learning;Currently+Exploring+the+World+of+VLSI" />
+<img src="assets/rabbit-01-banner.png" width="100%" alt="Rabbit-01 Chip Design Lab"/>
 
-<br/>
+### `HELLO, WORLD!` I'M PRINCE JHA 👋
 
-[![GitHub](https://img.shields.io/badge/GitHub-princejha2206-181717?style=for-the-badge&logo=github)](https://github.com/princejha2206)
-[![Instagram](https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/itz_frame.sync/)
+**Electronics & Communication Engineering Student | Aspiring VLSI Engineer**
+
+*Exploring the world where hardware meets logic, and logic becomes silicon.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/princejha2206)
+[![Verilog](https://img.shields.io/badge/Verilog-RTL-blue?style=for-the-badge)](https://github.com/princejha2206)
+[![MATLAB](https://img.shields.io/badge/MATLAB-Engineering-orange?style=for-the-badge&logo=mathworks)](https://github.com/princejha2206)
 
 </div>
 
 ---
 
-## 👋 A LITTLE ABOUT ME
+## 🧬 WHO AM I?
 
-Hey! I'm Prince, an Electronics and Communication Engineering student who loves exploring technology and understanding how things work.
+I'm Prince, an ECE student who enjoys exploring technology from the inside out.
 
-I'm interested in both hardware and software. From writing RTL code and experimenting with digital circuits to working with MATLAB, Linux and engineering tools, I enjoy learning by building things.
+My interests revolve around digital hardware, semiconductor design, signal processing, and building things that actually work.
 
-I don't want to limit myself to one technology. I'm always curious about what's happening behind the scenes.
+- 🔬 Exploring **VLSI, RTL Design & Digital Systems**
+- ⚡ Learning Verilog and SystemVerilog through practical projects.
+- 🧠 Interested in CPU architecture and custom SoC design.
+- 📡 Exploring DSP, MATLAB and communication systems.
+- 🛠️ Experimenting with hardware design and engineering tools.
+- 🌱 Learning something new, breaking things, debugging and building again.
 
-- 🔭 Currently exploring Digital Design and VLSI.
-- ⚡ Interested in RTL Design, ASIC and SoC Architecture.
-- 💻 Experimenting with Verilog, MATLAB and programming.
-- 🛠️ Enjoy working with engineering and development tools.
-- 🌱 Always learning something new and improving through projects.
-- 🤝 Open to collaborating, sharing ideas and learning from others.
+> I don't just want to use technology. I want to understand how it's built.
 
-**My philosophy:** Learn something. Build something. Understand how it works. Repeat.
+## 🐰 MEET RABBIT-01
 
----
+`SYSTEM STATUS: ONLINE`
 
-## ⚙️ TECHNOLOGY TOOLBOX
+Meet my little engineering companion.
 
-### Hardware & Digital Design
+Rabbit-01 represents my curiosity for electronics, digital logic and chip design.
 
-![Verilog](https://img.shields.io/badge/Verilog-RTL%20Design-00A6D6?style=flat-square)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-Exploring-8A2BE2?style=flat-square)
-![Digital Electronics](https://img.shields.io/badge/Digital%20Electronics-Logic-2563EB?style=flat-square)
-![ASIC](https://img.shields.io/badge/ASIC-Exploring-111827?style=flat-square)
-![SoC](https://img.shields.io/badge/SoC-Architecture-111827?style=flat-square)
+```text
+   RABBIT-01 INITIALIZING...
 
-### Programming & Development
+   [ OK ] DIGITAL LOGIC
+   [ OK ] RTL EXPLORATION
+   [RUN ] VLSI JOURNEY
+   [RUN ] SOC ARCHITECTURE
+
+   STATUS: ALWAYS LEARNING
+```
+
+## ⚙️ TECH STACK
+
+### Hardware Description & Design
+
+![Verilog](https://img.shields.io/badge/Verilog-1572B6?style=flat-square)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-8A2BE2?style=flat-square)
+![FPGA](https://img.shields.io/badge/FPGA-Engineering-blue?style=flat-square)
+![Digital Design](https://img.shields.io/badge/Digital_Design-Logic-green?style=flat-square)
+
+### Programming & Computing
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=flat-square&logo=mathworks)
+
+### EDA & Engineering Tools
+
+![Vivado](https://img.shields.io/badge/Xilinx_Vivado-ED1C24?style=flat-square)
+![Yosys](https://img.shields.io/badge/Yosys-RTL_Synthesis-blue?style=flat-square)
+![OpenLane](https://img.shields.io/badge/OpenLane-ASIC-purple?style=flat-square)
+![Altium](https://img.shields.io/badge/Altium_Designer-A5915F?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+## 🚀 FEATURED ENGINEERING PROJECTS
+
+| Project | Domain | Description |
+|---|---|---|
+| Verilog Digital Systems | RTL Design | Elevator controller, keypad controller and round-robin arbiter |
+| MATLAB Signal Processing | DSP | PCM, DPCM, Delta Modulation and SQNR |
+| Analog Electronics | Electronics | Analog circuit experiments and design |
+| 8-Channel Relay Module | Hardware | Electronic control and interfacing |
+| Neural Network Accelerator | VLSI | Exploring hardware acceleration using SystemVerilog |
+| Custom CPU / SoC | Computer Architecture | Exploring processor architecture and integration |
+
+### Explore my repositories
+
+- [Verilog & Vivado Projects](https://github.com/princejha2206/project-on-verilog-vivado-)
+- [MATLAB Projects](https://github.com/princejha2206/project-on-matlab)
+- [Analog Projects](https://github.com/princejha2206/analog-project)
+- [SolidWorks Projects](https://github.com/princejha2206/solidwork_project)
+- [All Repositories](https://github.com/princejha2206?tab=repositories)
+
+## 🧪 CURRENTLY IN THE LAB
+
+```text
+01. RTL DESIGN             [ LEARNING ]
+02. ADVANCED UART          [ EXPLORING ]
+03. CPU ARCHITECTURE       [ PLANNING ]
+04. CUSTOM SOC             [ EXPLORING ]
+05. ASIC DESIGN FLOW       [ LEARNING ]
+06. UVM VERIFICATION       [ EXPLORING ]
+```
+
+## 📊 GITHUB ACTIVITY
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?,python,linux,git,github,vscode" />
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=princejha2206&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=princejha2206&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=princejha2206&theme=tokyonight&hide_border=true)
 
 </div>
 
-### Engineering & Simulation Tools
+## 🌐 CONNECT WITH ME
 
-![MATLAB](https://img.shields.io/badge/MATLAB-Signal%20Processing-orange?style=flat-square)
-![Vivado](https://img.shields.io/badge/Xilinx-Vivado-CC0000?style=flat-square)
-![Yosys](https://img.shields.io/badge/Yosys-Exploring-4B5563?style=flat-square)
-![OpenLane](https://img.shields.io/badge/OpenLane-Exploring-4B5563?style=flat-square)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-CAD-red?style=flat-square)
+I'm always happy to connect with people who love electronics, programming, hardware design and technology.
 
----
-
-## 🚀 THINGS I'VE BUILT & EXPLORED
-
-I enjoy experimenting with different areas of engineering. Here are some of my projects.
-
-### 🔹 Digital Design & Verilog
-
-**[Verilog Projects – Vivado](https://github.com/princejha2206/project-on-verilog-vivado-)**
-
-- Elevator Controller
-- Round Robin Arbiter
-- Keypad Controller
-
-### 🔹 MATLAB & Signal Processing
-
-**[MATLAB Projects](https://github.com/princejha2206/project-on-matlab)**
-
-- PCM and DPCM
-- Delta Modulation
-- SQNR Comparison
-- Companding
-
-### 🔹 Analog Electronics
-
-**[Analog Project – 8 Relay Module](https://github.com/princejha2206/analog-project)**
-
-Exploring electronic circuits and relay-based hardware.
-
-### 🔹 Mechanical Design
-
-**[SolidWorks – Spider Plate](https://github.com/princejha2206/solidwork_project)**
-
-Exploring CAD modelling and mechanical design.
-
-### 🔹 Learning & Internship
-
-**[Internship Repository](https://github.com/princejha2206/internship)**
-
-A collection related to my learning experience with India Space Academy.
-
----
-
-## 🧠 CURRENTLY EXPLORING
-
-| Area | What I'm learning |
-|:---|:---|
-| RTL Design | Verilog & SystemVerilog |
-| Digital Design | FSM, Datapath & Control Logic |
-| ASIC Design | Synthesis & Physical Design |
-| SoC Architecture | CPU & AMBA Protocols |
-| Verification | Testbenches & UVM |
-| Signal Processing | DSP & MATLAB |
-
----
-
-## 📊 MY GITHUB ACTIVITY
+**Let's learn, build, experiment and grow together.**
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=princejha2206&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=00D4FF&icon_color=8A2BE2&text_color=FFFFFF" />
+### `RABBIT-01 SIGNING OFF...`
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=princejha2206&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=00D4FF&text_color=FFFFFF" />
+**STAY CURIOUS. KEEP BUILDING. THINK IN SILICON.** 🐰
 
-<br/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=princejha2206&bg_color=080B16&color=00D4FF&line=8A2BE2&point=FFFFFF&hide_border=true&area=true" />
-
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=princejha2206&theme=tokyonight&hide_border=true&background=080B16" />
-
-</div>
-
----
-
-## 🐍 MY CONTRIBUTION JOURNEY
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/princejha2206/itz_frame.sync/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
-## 🤝 LET'S CONNECT!
-
-I'm always happy to connect with people who love technology, enjoy building things, or simply want to exchange ideas.
-
-Whether it's hardware, software, electronics, coding or something completely new, let's learn together!
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/princejha2206)
-[![Instagram](https://img.shields.io/badge/Instagram-Say%20Hello-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/itz_frame.sync/)
-
-<br/><br/>
-
-### "Stay curious. Keep building. Never stop exploring."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:301060,100:080B16&height=120&section=footer" width="100%"/>
+⭐ Thanks for visiting my engineering lab!
 
 </div>
